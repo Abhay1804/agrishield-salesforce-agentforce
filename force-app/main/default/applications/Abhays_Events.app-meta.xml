@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomApplication xmlns="http://soap.sforce.com/2006/04/metadata">
+    <brand>
+        <headerColor>#0070D2</headerColor>
+        <logo>Hanuman_Chalisa_img</logo>
+        <logoVersion>1</logoVersion>
+        <shouldOverrideOrgTheme>false</shouldOverrideOrgTheme>
+    </brand>
+    <description>Application to manage Events of Abhay the Elite</description>
+    <formFactors>Small</formFactors>
+    <formFactors>Large</formFactors>
+    <isNavAutoTempTabsDisabled>false</isNavAutoTempTabsDisabled>
+    <isNavPersonalizationDisabled>false</isNavPersonalizationDisabled>
+    <isNavTabPersistenceDisabled>false</isNavTabPersistenceDisabled>
+    <isOmniPinnedViewEnabled>false</isOmniPinnedViewEnabled>
+    <label>Abhay&apos;s Event&apos;s</label>
+    <navType>Standard</navType>
+    <tabs>Event__c</tabs>
+    <tabs>Attenede__c</tabs>
+    <tabs>RSVP__c</tabs>
+    <tabs>Warehouse__c</tabs>
+    <tabs>Inventory_Item__c</tabs>
+    <tabs>Purchase_Order__c</tabs>
+    <tabs>Order_Line_Item__c</tabs>
+    <tabs>Land_Parcel__c</tabs>
+    <tabs>Insurance_Policy__c</tabs>
+    <tabs>Weather_Log__c</tabs>
+    <tabs>Payout_Claim__c</tabs>
+    <tabs>Integration_Log__c</tabs>
+    <uiType>Lightning</uiType>
+    <utilityBar>Abhay_s_Event_s_UtilityBar</utilityBar>
+</CustomApplication>

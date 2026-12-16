@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiPromptTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <developerName>Generate_Claim_Risk_Brief</developerName>
+    <masterLabel>Generate Claim Risk Brief</masterLabel>
+    <relatedEntity>Payout_Claim__c</relatedEntity>
+    <relatedField>Payout_Claim__c.AI_Risk_Summary__c</relatedField>
+    <templateVersions>
+        <content>You are an agricultural insurance underwriting analyst for AgriShield.
+Write a concise 3-sentence risk and payout brief for the following parametric crop insurance claim:
+- Claim Number: {{Input.Payout_Claim__c.Name}}
+- Policy: {{Input.Payout_Claim__c.Insurance_Policy__r.Name}}
+- Farmer: {{Input.Payout_Claim__c.Insurance_Policy__r.Farmer__r.Name}}
+- Land Parcel: {{Input.Payout_Claim__c.Insurance_Policy__r.Land_Parcel__r.Name}} ({{Input.Payout_Claim__c.Insurance_Policy__r.Land_Parcel__r.Crop_Type__c}})
+- Trigger Reason: {{Input.Payout_Claim__c.Trigger_Reason__c}}
+- Payout Amount: {{Input.Payout_Claim__c.Payout_Amount__c}}
+- Current Status: {{Input.Payout_Claim__c.Status__c}}
+​Explain why the parametric threshold was breached, confirm the payout status, and recommend one agronomic next step for the farmer. Keep it under 75 words.
+​⁠</content>
+        <inputs>
+            <apiName>RelatedEntity</apiName>
+            <definition>SOBJECT://Payout_Claim__c</definition>
+            <referenceName>Input.Payout_Claim__c</referenceName>
+            <required>true</required>
+        </inputs>
+        <primaryModel>sfdc_ai__DefaultGPT56Luna</primaryModel>
+        <status>Published</status>
+    </templateVersions>
+    <templateVersions>
+        <content>You are an agricultural insurance underwriting analyst for AgriShield.
+Write a concise 3-sentence risk and payout brief for the following parametric crop insurance claim:
+- Claim Number: {{Input.Payout_Claim__c.Name}}
+- Policy: {{Input.Payout_Claim__c.Insurance_Policy__r.Name}}
+- Farmer: {{Input.Payout_Claim__c.Insurance_Policy__r.Farmer__r.Name}}
+- Land Parcel: {{Input.Payout_Claim__c.Insurance_Policy__r.Land_Parcel__r.Name}} ({{Input.Payout_Claim__c.Insurance_Policy__r.Land_Parcel__r.Crop_Type__c}})
+- Trigger Reason: {{Input.Payout_Claim__c.Trigger_Reason__c}}
+- Payout Amount: {{Input.Payout_Claim__c.Payout_Amount__c}}
+- Current Status: {{Input.Payout_Claim__c.Status__c}}
+​Explain why the parametric threshold was breached, confirm the payout status, and recommend one agronomic next step for the farmer. Keep it under 75 words.
+​⁠</content>
+        <inputs>
+            <apiName>RelatedEntity</apiName>
+            <definition>SOBJECT://Payout_Claim__c</definition>
+            <referenceName>Input.Payout_Claim__c</referenceName>
+            <required>true</required>
+        </inputs>
+        <primaryModel>sfdc_ai__DefaultOpenAIGPT4OmniMini</primaryModel>
+        <status>Published</status>
+    </templateVersions>
+    <type>einstein_gpt__fieldCompletion</type>
+    <visibility>Global</visibility>
+</GenAiPromptTemplate>

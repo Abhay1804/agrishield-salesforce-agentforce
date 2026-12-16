@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomApplication xmlns="http://soap.sforce.com/2006/04/metadata">
+    <brand>
+        <headerColor>#9EE1E7</headerColor>
+        <shouldOverrideOrgTheme>false</shouldOverrideOrgTheme>
+    </brand>
+    <formFactors>Small</formFactors>
+    <formFactors>Large</formFactors>
+    <isNavAutoTempTabsDisabled>false</isNavAutoTempTabsDisabled>
+    <isNavPersonalizationDisabled>false</isNavPersonalizationDisabled>
+    <isNavTabPersistenceDisabled>false</isNavTabPersistenceDisabled>
+    <isOmniPinnedViewEnabled>false</isOmniPinnedViewEnabled>
+    <label>B2B Order &amp; Inventory Manager</label>
+    <navType>Standard</navType>
+    <tabs>Warehouse__c</tabs>
+    <tabs>Inventory_Item__c</tabs>
+    <tabs>standard-PurchaseOrder</tabs>
+    <tabs>Order_Line_Item__c</tabs>
+    <tabs>standard-Account</tabs>
+    <tabs>standard-report</tabs>
+    <tabs>standard-Dashboard</tabs>
+    <tabs>Order_Builder</tabs>
+    <tabs>Land_Parcel__c</tabs>
+    <tabs>Insurance_Policy__c</tabs>
+    <tabs>Weather_Log__c</tabs>
+    <tabs>Payout_Claim__c</tabs>
+    <tabs>Integration_Log__c</tabs>
+    <uiType>Lightning</uiType>
+    <utilityBar>B2B_Order_Inventory_Manager_UtilityBar</utilityBar>
+</CustomApplication>
