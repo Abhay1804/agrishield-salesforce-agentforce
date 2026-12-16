@@ -95,6 +95,39 @@ AgriShield models insured farms, seasonal policies, weather telemetry, automated
   * Backed by **`AgriShieldAgentActions`** (`public without sharing class` with `@InvocableMethod` `Get Farm Risk and Claim Briefing`), allowing officers or farmers to query by farmer name (e.g., *Suresh Verma*), land parcel (e.g., *Agra East Farm*), or claim number (e.g., *CLM-0003*) to receive active policy details, claim statuses, and live Open-Meteo weather conditions in a single conversational response.
 
 ---
+## Live Demo & UI Walkthrough
+
+### 1. AgriShield Parametric Operations Command Center (LWC + Flow)
+Real-time KPI tracking, on-demand Open-Meteo geo-coordinate weather checks, one-click claim approvals, and farmer onboarding.
+![AgriShield Command Center](screenshots/command-center-lwc.png)
+
+### 2. In-App Agentforce Operations Advisor
+Embedded Lightning Employee Agent providing conversational farm risk briefings, live Open-Meteo telemetry, and claim statuses directly inside the AgriShield app.
+![Agentforce In-App Advisor](screenshots/agentforce-in-app-advisor.png)
+
+### 3. Agentforce Studio Subagent Routing & Groundedness Trace
+Multi-step reasoning trace routing to the `Crop Insurance and Weather Risk` subagent, invoking `AgriShieldAgentActions`, and passing output groundedness verification.
+![Agentforce Studio Trace](screenshots/agentforce-studio-trace.png)
+
+### 4. Einstein Prompt Builder — Automated Claim Risk Brief
+GPT-4o mini field-generation prompt template synthesizing parametric breach thresholds and payout status into an underwriter brief on `Payout_Claim__c`.
+![Prompt Builder Risk Summary](screenshots/prompt-builder-summary.png)
+
+### 5. Parametric Data Model Views
+<details>
+<summary>Click to expand custom object records (Land Parcels, Policies, Weather Logs & Payout Claims)</summary>
+
+| Geo-Tagged Land Parcels (`Land_Parcel__c`) | Active Seasonal Policies (`Insurance_Policy__c`) |
+| :---: | :---: |
+| ![Land Parcels](screenshots/data-land-parcels.png) | ![Insurance Policies](screenshots/data-insurance-policies.png) |
+
+| Daily Weather Telemetry (`Weather_Log__c`) | Automated Payout Claims (`Payout_Claim__c`) |
+| :---: | :---: |
+| ![Weather Logs](screenshots/data-weather-logs.png) | ![Payout Claims](screenshots/data-payout-claims.png) |
+
+</details>
+
+---
 
 ## Project Structure
 
